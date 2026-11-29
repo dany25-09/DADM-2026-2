@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">autenticacion</string>
+    <string name="default_web_client_id" translatable="false">TODO_REEMPLAZAR_WEB_CLIENT_ID.apps.googleusercontent.com</string>
+    <string name="sign_in_title">Reto 12 — Autenticación con Google</string>
+    <string name="sign_in_google">Iniciar sesión con Google</string>
+    <string name="sign_out">Cerrar sesión</string>
+    <string name="auth_success">Autenticación exitosa</string>
+    <string name="auth_failed">Autenticación fallida</string>
+</resources>
