@@ -1,33 +1,41 @@
 {
   "project_info": {
-    "project_number": "000000000000",
-    "project_id": "autenticacion-placeholder",
-    "storage_bucket": "autenticacion-placeholder.appspot.com"
+    "project_number": "138083363926",
+    "project_id": "reto12-autenticacion",
+    "storage_bucket": "reto12-autenticacion.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:000000000000:android:0000000000000000000000",
+        "mobilesdk_app_id": "1:138083363926:android:22c45583bc6e435cc85ff7",
         "android_client_info": {
           "package_name": "com.example.autenticacion"
         }
       },
       "oauth_client": [
         {
-          "client_id": "000000000000-placeholder.apps.googleusercontent.com",
+          "client_id": "138083363926-ivohagemac9g5t9oikk8ln25d4ipmjoh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.autenticacion",
+            "certificate_hash": "5f69750b781827a5bc6c31c1815b9d577b4c8815"
+          }
+        },
+        {
+          "client_id": "138083363926-9pilu59vstpjhe211ngneopcqo58lnna.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyPLACEHOLDER_REPLACE_WITH_REAL_KEY00"
+          "current_key": "AIzaSyD2KUyw5pDObUWtsHLmI7AUrE7GpePUWt4"
         }
       ],
       "services": {
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "000000000000-placeholder.apps.googleusercontent.com",
+              "client_id": "138083363926-9pilu59vstpjhe211ngneopcqo58lnna.apps.googleusercontent.com",
               "client_type": 3
             }
           ]
